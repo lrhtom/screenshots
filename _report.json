@@ -1,0 +1,876 @@
+{
+  "generatedAt": "2026-07-28T15:03:09.126Z",
+  "baseUrl": "http://localhost:5173",
+  "viewport": {
+    "width": 1800,
+    "height": 1125
+  },
+  "zoom": 0.8,
+  "fullPage": false,
+  "autoFull": true,
+  "autoScroll": true,
+  "langs": [
+    "en"
+  ],
+  "summary": {
+    "ok": 82,
+    "warn": 0,
+    "skip": 2,
+    "fail": 0,
+    "elapsedSeconds": 516
+  },
+  "billingGuard": {
+    "blockedCount": 2,
+    "blocked": [
+      "POST /api/writing/chat",
+      "POST /api/writing/chat"
+    ],
+    "atBalanceStart": 128488,
+    "atBalanceEnd": 128488,
+    "atSpent": 0
+  },
+  "results": [
+    {
+      "lang": "en",
+      "name": "login",
+      "path": "/login",
+      "file": "login.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 17209
+    },
+    {
+      "lang": "en",
+      "name": "register",
+      "path": "/register",
+      "file": "register.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 8490
+    },
+    {
+      "lang": "en",
+      "name": "mock_hub",
+      "path": "/mock/:mockId",
+      "file": null,
+      "status": "skip",
+      "errors": [
+        "无可用模拟考记录"
+      ],
+      "ms": 0
+    },
+    {
+      "lang": "en",
+      "name": "writing_full_hub",
+      "path": "/writing/full/:writingFullId",
+      "file": null,
+      "status": "skip",
+      "errors": [
+        "无可用写作全套练习"
+      ],
+      "ms": 0
+    },
+    {
+      "lang": "en",
+      "name": "home",
+      "path": "/",
+      "file": "home.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 9896
+    },
+    {
+      "lang": "en",
+      "name": "settings",
+      "path": "/settings",
+      "file": "settings.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4368
+    },
+    {
+      "lang": "en",
+      "name": "store",
+      "path": "/store",
+      "file": "store.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 3817
+    },
+    {
+      "lang": "en",
+      "name": "feedback",
+      "path": "/feedback",
+      "file": "feedback.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 3563
+    },
+    {
+      "lang": "en",
+      "name": "markdown_notes",
+      "path": "/markdown-notes",
+      "file": "markdown_notes.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 3667
+    },
+    {
+      "lang": "en",
+      "name": "profile",
+      "path": "/profile",
+      "file": "profile.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 4377
+    },
+    {
+      "lang": "en",
+      "name": "profile_analytics",
+      "path": "/profile",
+      "file": "profile_analytics.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 4793
+    },
+    {
+      "lang": "en",
+      "name": "profile_goals",
+      "path": "/profile",
+      "file": "profile_goals.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4696
+    },
+    {
+      "lang": "en",
+      "name": "profile_finance",
+      "path": "/profile",
+      "file": "profile_finance.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 4941
+    },
+    {
+      "lang": "en",
+      "name": "profile_backpack",
+      "path": "/profile",
+      "file": "profile_backpack.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4689
+    },
+    {
+      "lang": "en",
+      "name": "profile_settings",
+      "path": "/profile",
+      "file": "profile_settings.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 4995
+    },
+    {
+      "lang": "en",
+      "name": "profile_feedback",
+      "path": "/profile",
+      "file": "profile_feedback.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5474
+    },
+    {
+      "lang": "en",
+      "name": "profile_manual",
+      "path": "/profile",
+      "file": "profile_manual.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 4790
+    },
+    {
+      "lang": "en",
+      "name": "profile_background",
+      "path": "/profile",
+      "file": "profile_background.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5146
+    },
+    {
+      "lang": "en",
+      "name": "profile_admin_users",
+      "path": "/profile",
+      "file": "profile_admin_users.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 7267
+    },
+    {
+      "lang": "en",
+      "name": "profile_admin_feedback",
+      "path": "/profile",
+      "file": "profile_admin_feedback.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 5375
+    },
+    {
+      "lang": "en",
+      "name": "profile_admin_routes",
+      "path": "/profile",
+      "file": "profile_admin_routes.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 9782
+    },
+    {
+      "lang": "en",
+      "name": "profile_admin_ai_usage",
+      "path": "/profile",
+      "file": "profile_admin_ai_usage.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 7643
+    },
+    {
+      "lang": "en",
+      "name": "profile_admin_code_stats",
+      "path": "/profile",
+      "file": "profile_admin_code_stats.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 7452
+    },
+    {
+      "lang": "en",
+      "name": "profile_admin_service_health",
+      "path": "/profile",
+      "file": "profile_admin_service_health.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 10318
+    },
+    {
+      "lang": "en",
+      "name": "prompts",
+      "path": "/prompts",
+      "file": "prompts.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 7287
+    },
+    {
+      "lang": "en",
+      "name": "prompts_create",
+      "path": "/prompts",
+      "file": "prompts_create.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 5568
+    },
+    {
+      "lang": "en",
+      "name": "practice_hub",
+      "path": "/practice",
+      "file": "practice_hub.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 5747
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai",
+      "path": "/practice/ai",
+      "file": "practice_ai.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 7492
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_bank_listening",
+      "path": "/practice/ai/bank?skill=listening",
+      "file": "practice_ai_bank_listening.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 8936
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_bank_reading",
+      "path": "/practice/ai/bank?skill=reading",
+      "file": "practice_ai_bank_reading.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 9446
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_bank_writing",
+      "path": "/practice/ai/bank?skill=writing",
+      "file": "practice_ai_bank_writing.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 9406
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_bank_speaking",
+      "path": "/practice/ai/bank?skill=speaking",
+      "file": "practice_ai_bank_speaking.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 8220
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_others",
+      "path": "/practice/ai/others",
+      "file": "practice_ai_others.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 6704
+    },
+    {
+      "lang": "en",
+      "name": "practice_reading_config",
+      "path": "/practice/ai/reading",
+      "file": "practice_reading_config.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5927
+    },
+    {
+      "lang": "en",
+      "name": "practice_listening_config",
+      "path": "/practice/ai/listening",
+      "file": "practice_listening_config.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 6807
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_bank_listening_open",
+      "path": "/practice/ai/bank?skill=listening",
+      "file": "practice_ai_bank_listening_open.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 8609
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_bank_reading_open",
+      "path": "/practice/ai/bank?skill=reading",
+      "file": "practice_ai_bank_reading_open.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 11443
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_bank_writing_open",
+      "path": "/practice/ai/bank?skill=writing",
+      "file": "practice_ai_bank_writing_open.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 11494
+    },
+    {
+      "lang": "en",
+      "name": "practice_ai_bank_speaking_open",
+      "path": "/practice/ai/bank?skill=speaking",
+      "file": "practice_ai_bank_speaking_open.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 8019
+    },
+    {
+      "lang": "en",
+      "name": "mock_config",
+      "path": "/practice/ai/mock",
+      "file": "mock_config.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4815
+    },
+    {
+      "lang": "en",
+      "name": "reading",
+      "path": "/reading",
+      "file": "reading.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4525
+    },
+    {
+      "lang": "en",
+      "name": "listening",
+      "path": "/listening",
+      "file": "listening.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5346
+    },
+    {
+      "lang": "en",
+      "name": "speaking",
+      "path": "/speaking",
+      "file": "speaking.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5197
+    },
+    {
+      "lang": "en",
+      "name": "speaking_chat",
+      "path": "/speaking/chat",
+      "file": "speaking_chat.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5002
+    },
+    {
+      "lang": "en",
+      "name": "speaking_summary",
+      "path": "/speaking/summary",
+      "file": "speaking_summary.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4564
+    },
+    {
+      "lang": "en",
+      "name": "writing_hub",
+      "path": "/writing",
+      "file": "writing_hub.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4713
+    },
+    {
+      "lang": "en",
+      "name": "writing_chat_config",
+      "path": "/writing/chat-config",
+      "file": "writing_chat_config.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5812
+    },
+    {
+      "lang": "en",
+      "name": "writing_correction",
+      "path": "/writing/correction",
+      "file": "writing_correction.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 6606
+    },
+    {
+      "lang": "en",
+      "name": "writing_task1",
+      "path": "/writing/task1",
+      "file": "writing_task1.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5589
+    },
+    {
+      "lang": "en",
+      "name": "writing_task2",
+      "path": "/writing/task2",
+      "file": "writing_task2.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5206
+    },
+    {
+      "lang": "en",
+      "name": "writing_task2_opinion",
+      "path": "/writing/task2/opinion",
+      "file": "writing_task2_opinion.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4911
+    },
+    {
+      "lang": "en",
+      "name": "writing_task2_opinion_drill",
+      "path": "/writing/task2/opinion-drill",
+      "file": "writing_task2_opinion_drill.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5121
+    },
+    {
+      "lang": "en",
+      "name": "writing_task2_opinion_drill_doing",
+      "path": "/writing/task2/opinion-drill/doing",
+      "file": "writing_task2_opinion_drill_doing.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4890
+    },
+    {
+      "lang": "en",
+      "name": "writing_chat",
+      "path": "/writing/chat",
+      "file": "writing_chat.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 6221
+    },
+    {
+      "lang": "en",
+      "name": "writing_ai_teacher_gen",
+      "path": "/writing/ai-teacher",
+      "file": "writing_ai_teacher_gen.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4730
+    },
+    {
+      "lang": "en",
+      "name": "writing_ai_teacher_lesson",
+      "path": "/writing/ai-teacher/lesson",
+      "file": "writing_ai_teacher_lesson.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5412
+    },
+    {
+      "lang": "en",
+      "name": "writing_task1_ai_teacher_gen",
+      "path": "/writing/task1-ai-teacher",
+      "file": "writing_task1_ai_teacher_gen.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5110
+    },
+    {
+      "lang": "en",
+      "name": "writing_task1_ai_teacher_lesson",
+      "path": "/writing/task1-ai-teacher/lesson",
+      "file": "writing_task1_ai_teacher_lesson.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5018
+    },
+    {
+      "lang": "en",
+      "name": "writing_ai_teachers",
+      "path": "/writing/ai-teachers",
+      "file": "writing_ai_teachers.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4626
+    },
+    {
+      "lang": "en",
+      "name": "writing_records",
+      "path": "/writing/ai-teachers/records",
+      "file": "writing_records.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 8616
+    },
+    {
+      "lang": "en",
+      "name": "writing_task2_doing",
+      "path": "/writing/task2/doing?bankId=21",
+      "file": "writing_task2_doing.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5417
+    },
+    {
+      "lang": "en",
+      "name": "writing_chart_doing",
+      "path": "/writing/chart/doing?bankId=25",
+      "file": "writing_chart_doing.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 6398
+    },
+    {
+      "lang": "en",
+      "name": "writing_full_config",
+      "path": "/writing/full",
+      "file": "writing_full_config.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 4869
+    },
+    {
+      "lang": "en",
+      "name": "reading_doing",
+      "path": "/reading?bankId=140",
+      "file": "reading_doing.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 6218
+    },
+    {
+      "lang": "en",
+      "name": "listening_doing",
+      "path": "/listening?bankId=138",
+      "file": "listening_doing.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5917
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_hub",
+      "path": "/vocabulary",
+      "file": "vocabulary_hub.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4671
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_training_config",
+      "path": "/vocabulary/practice",
+      "file": "vocabulary_training_config.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 4751
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_custom_cards_create",
+      "path": "/vocabulary/custom-cards",
+      "file": "vocabulary_custom_cards_create.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5042
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_notebook_list",
+      "path": "/vocabulary/notebook",
+      "file": "vocabulary_notebook_list.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4885
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_notebook_detail",
+      "path": "/vocabulary/notebook/3",
+      "file": "vocabulary_notebook_detail.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5528
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_books_list",
+      "path": "/vocabulary/books",
+      "file": "vocabulary_books_list.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4726
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_book_detail",
+      "path": "/vocabulary/books/1",
+      "file": "vocabulary_book_detail.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 5704
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_plans",
+      "path": "/vocabulary/plans",
+      "file": "vocabulary_plans.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5272
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_plan_detail",
+      "path": "/vocabulary/plans/7",
+      "file": "vocabulary_plan_detail.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 7230
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_flashcard_config",
+      "path": "/vocabulary/flashcard",
+      "file": "vocabulary_flashcard_config.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5732
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_flashcard",
+      "path": "/vocabulary/flashcard/doing",
+      "file": "vocabulary_flashcard.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 6871
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_training_doing",
+      "path": "/vocabulary/practice/dictation/doing",
+      "file": "vocabulary_training_doing.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 5124
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_custom_cards_study",
+      "path": "/vocabulary/custom-cards/study",
+      "file": "vocabulary_custom_cards_study.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5035
+    },
+    {
+      "lang": "en",
+      "name": "vocabulary_custom_cards_result",
+      "path": "/vocabulary/custom-cards/result",
+      "file": "vocabulary_custom_cards_result.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4694
+    },
+    {
+      "lang": "en",
+      "name": "creative_workshop",
+      "path": "/creative-workshop",
+      "file": "creative_workshop.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5334
+    },
+    {
+      "lang": "en",
+      "name": "creative_workshop_favorites",
+      "path": "/creative-workshop/favorites",
+      "file": "creative_workshop_favorites.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 4845
+    },
+    {
+      "lang": "en",
+      "name": "creative_workshop_preview",
+      "path": "/creative-workshop/pages/5",
+      "file": "creative_workshop_preview.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 5232
+    },
+    {
+      "lang": "en",
+      "name": "creative_workshop_edit",
+      "path": "/creative-workshop/edit/5",
+      "file": "creative_workshop_edit.png",
+      "status": "ok",
+      "full": false,
+      "errors": [],
+      "ms": 7274
+    },
+    {
+      "lang": "en",
+      "name": "not_found_redirect",
+      "path": "/__no_such_page__",
+      "file": "not_found_redirect.png",
+      "status": "ok",
+      "full": true,
+      "errors": [],
+      "ms": 7603
+    }
+  ]
+}
